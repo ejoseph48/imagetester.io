@@ -8,6 +8,8 @@
 
 <body>
 
+{background-image: url('website background.jpg')}
+
 <p>Welcome to my webpage!</p>
 
 </body>

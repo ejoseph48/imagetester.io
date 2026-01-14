@@ -8,7 +8,7 @@
 
 <body>
 
-{background-image: url('https://previews.123rf.com/images/vitmann/vitmann2109/vitmann210900412/174317978-hippie-trippy-psychedelic-rainbow-background-lsd-colorful-wallpaper-abstract-hypnotic-illusion.jpg')}
+background-image: url("../images/background.png");
 
 <p>Welcome to my webpage!</p>
 
